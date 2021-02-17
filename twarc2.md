@@ -29,7 +29,7 @@ line API could look like.
 - Release early and release often to allow people to test and work against new 
   functionality/identify problems as soon as possible
 - Listen to users to find the right balance between simplicity and ease of use against flexibility and additional functionality
-* Documentation should be accessible and help people get off the ground with practical usage but shouldn't duplicate details in Twitter's documentation.
+- Documentation should be accessible and help people get off the ground with practical usage but shouldn't duplicate details in Twitter's documentation.
 
 ## Data Collection Architecture and Components
 
