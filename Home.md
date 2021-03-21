@@ -6,3 +6,4 @@ Please feel empowered to add new pages, it's a wiki! You can send a pull request
 
 * [twarc2](twarc2): general design principles and goals for a new major version of twarc geared towards the Twitter v2 API which will be subsuming the Twitter v1.1 API at some indeterminate time in the near future.
 * [Working with v2 formats](Working-with-v2-Tweet-Formats): a description of how to document and configure the many options available under the Twitter v2 API.
+* [twarc2 on Windows10](twarc2-on-Windows-10): some notes about using twarc2 on Windows.
