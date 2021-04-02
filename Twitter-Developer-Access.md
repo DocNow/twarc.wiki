@@ -14,7 +14,7 @@ Fill out the forms for a new developer Account here: <https://developer.twitter.
 
 ## Step 2: Apply for the special Academic Access v2 Endpoint
 
-Even if you specify your use case as "Academic" you will not automatically get access to the new Search endpoint with higher limits for academic use. You must fill in an additional form: <https://developer.twitter.com/en/portal/petition/academic/is-it-right-for-you>
+Even if you specify your use case as "Academic" you will not automatically get access to the [new Search endpoint](https://developer.twitter.com/en/docs/twitter-api/tweets/search/api-reference/get-tweets-search-all) with higher limits for academic use. You must fill in an additional form: <https://developer.twitter.com/en/portal/petition/academic/is-it-right-for-you>
 
 This may also take a couple of days or weeks.
 
