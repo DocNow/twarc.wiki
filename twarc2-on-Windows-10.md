@@ -2,8 +2,6 @@
 
 This guide assumes you already have a Twitter Developer Account, a registered App with your keys and a Bearer Token, and Python installed on Windows.
 
-As a motivating example, we will gather tweets about a breaking news trend. We will use both the Search API for older data and Streaming API for new Tweets, and process the results to extract extra metadata about tweets.
-
 ## Prerequisites and Installation
 
 You must have Python installed and working on Windows.
