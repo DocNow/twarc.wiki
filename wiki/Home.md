@@ -2,7 +2,7 @@
 
 Welcome to the twarc wiki. We mostly use this space to organically share ideas for how to develop and use twarc. In practice this means its a place for documentation about the design that doesn't fit comfortably into a discrete issue ticket.
 
-For twarc Documentation, please use https://twarc-project.readthedocs.io/en/latest/
+**For twarc User Documentation, please use** [**https://twarc-project.readthedocs.io**](https://twarc-project.readthedocs.io/en/latest/) 
 
 Please feel empowered to add new pages, it's a wiki! You can send a pull request, or if you prefer create an [issue](https://github.com/DocNow/docnow/issues) to request the ability to edit directly. Ideas developed here can eventually migrate into issue tickets and into the twarc module (or other modules).
 
