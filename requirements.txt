@@ -1,0 +1,6 @@
+pytest
+twarc
+mkdocs
+mkdocs-material
+mkdocstrings
+mkdocs-click
