@@ -21,8 +21,6 @@ If you explore the donwloaded json file you can see different examples. If you c
 
 ## 3. Extract all relevant links
 
-
-
 I've created a R script to do this: extract all the different links in the tweets and analyze them. Code available at https://code.montera34.com/numeroteca/tuits-analysis/-/blob/master/analysis/links-in-tweets.R
 
 The are many things to improve, but so far the code is working.
@@ -71,6 +69,18 @@ I created this chart above without the Twitter links, because if Twitter URL are
 ![](https://code.montera34.com/numeroteca/tuits-analysis/-/raw/e756aae2abb0880e59e970d98546d95f93e96a2c/images/cifuentes/cifuentes_links-by-domain_points.png)
 
 There are many more analysis that I am going to explore.
+
+
+To classify the domains I use this manual classification (based on Spanish news media ecosystem":
+```
+news_media <- c("eldiario.es","m.eldiario.es","publico.es","elplural.com","elboletin.com","elespanol.com","eljueves.es","huffingtonpost.es",    "nuevatribuna.es","atres.red","elindependiente.com","okdiario.com","okdario.com","cadenser.com","elconfidencial.com","elmundo.es","estrelladigital.es","infolibre.es","elpolitiko.com","vozpopuli.com","rac1.cat","europapress.es","digitalsevilla.es","elpais.com","periodistadigital.com","libertadigital.com","lrzn.es","diario.es","lavanguardia.com","elperiodico.com","blogs.publico.es","abc-es","lamarea.com","esdiario.es","a.msn.com","e24diari.es","rrss.abc.es","lasexta.com","ondace.ro","Eldiario.es","m.publico.es","cronicaglobal.elespanol.com","elnacional.cat","ElDiario.es","elPeriodi.co")
+socialmedia <- c("meneame.net","change.org","twitter.com","facebook.com","cards.twitter.com","flip.it","klinews.com","paper.li")
+video <- c("youtu.be","youtube.com","pspc.tv")
+shorteners <- c("buff.ly","bit.ly","dlvr.it","ow.ly","goo.gl","trib.al","tinyurl.com","ift.tt")
+society <- c("mats-sanidad.com")
+other <- c("google.com","google.es")
+```
+
 
 ### By type of domain
 
